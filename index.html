@@ -1,0 +1,43 @@
+<!-- Student Name: Joanne Brennan Elliott 
+Student Number: X23410001 
+Web Design and Client Side Scripting 
+Week 9 Lab Part #2.1 20.11.2025  
+Index.html
+
+ Create a web page that asks a user how many subjects they take, 
+ and what marks they got in each subject. The application should then output their results
+
+Bonus: Tell the user their grade from A-F based on their results
+ -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+	<meta charset="UTF-8">
+		<title>Week9 Student Results</title>
+		<link rel="stylesheet" href="style/style.css"/>    <!-- Link to external CSS file -->
+
+	</head>
+	
+	<body id="body">
+	
+        <!--Title -->
+        <div class="title"><h2>Student Results </h2></div>
+      
+		<!--<label for="subjectCount">How many subjects do you take?</label> -->
+		<label for="subjectCount" > How many subjects do you take? </label>
+		<input type="number" required id="subjectCount">
+
+		<button onclick="StudentInput()">Next</button>
+		
+		<div id="marksSection"></div>
+		
+		<br/><br/>
+        <!--<div id="results" class="result" style="display:none;"></div> -->
+       <div id="results"></div>
+
+		<script src="script.js"></script>
+	</body>	
+</html>
+
