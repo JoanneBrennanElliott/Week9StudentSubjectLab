@@ -1,0 +1,47 @@
+/* Student Name: Joanne Brennan Elliott */
+/* Student Number: X23410001*/
+/* Web Design and Client Side Scripting */
+/* Week 9 Lab Part #2.1 20.11.2025  -*/
+
+body{
+
+	font-family: Arial, sans-serif;		 /* Clean, modern font */		
+	color:black;      					/* Black text for readability */
+	background-color:#f8f9fa;
+ 	display:flex;
+	flex-direction:column;
+ 	align-items:center;
+ 	height:100vh;
+	justify-content: center;
+	text-align:center;				 	 /* Centered text alignment */
+  	border-radius: 8px;                  /* Slightly rounded corners for a softer look */
+}
+ 
+h2{
+	 font-size:2.5rem;
+ 	text-align:center;
+ 	margin-bottom:15px;	
+ }
+ 
+button{
+    margin-top: 15px;
+    padding: 8px;
+    cursor: pointer;
+	background-color:#f8f9fa;
+	border-radius: 8px; 
+ }
+ 
+ #marksSection{
+ 	text-align:center;
+ 	margin-bottom:15px;
+	border-radius: 8px; 
+	padding-bottom: 15px;
+	padding-top:15px;
+ }
+ 
+ #results{
+	   font-size:2.5rem;
+ 	text-align:center;
+ 	margin-bottom:15px;	
+ }
+ 
